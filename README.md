@@ -36,9 +36,9 @@ Combining interior (dungeon) and exterior environments required understanding ho
 
 ## Screenshots
 
-![Environment Overview](screenshots/landscape_01.png)
-![Mountain Landscape](screenshots/landscape_02.png)
-![Canyon Entrance](screenshots/landscape_03.png)
+![Environment Overview](screenshots/Landscape_01.png)
+![Mountain Landscape](screenshots/Landscape_02.png)
+![Canyon Entrance](screenshots/Landscape_03.png)
 ![Landscape Material Graph](screenshots/material_graph.png)
 
 ---
